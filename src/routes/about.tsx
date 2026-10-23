@@ -73,7 +73,6 @@ function About() {
             >
               <h1>About Me</h1>
               <p>
-                {" "}
                 I started my career as a web designer completing interface
                 designs, illustration work, and simple web-based games and
                 screensavers. I was attracted to programming in the early 2000s
@@ -111,89 +110,27 @@ function About() {
               ))}
 
               <hr />
-              {/* Technical Skills */}
-              <div id="technical-skills">
-                <h2>Technical Skills</h2>
-
-                <grid-container style={{ margin: "0 auto", padding: "0" }}>
-                  <grid-row style={{ alignItems: "stretch" }}>
-                    <grid-col span="6" style={{ display: "flex" }}>
-                      <div className="box">
-                        <h3>Front-end</h3>
-                        <ul>
-                          <li>HTML</li>
-                          <li>CSS</li>
-                          <li>JavaScript</li>
-                          <li>Vue.js</li>
-                          <li>TypeScript</li>
-                          <li>React</li>
-                          <li>Next.js</li>
-                          <li>Solid.js</li>
-                        </ul>
-                      </div>
-                    </grid-col>
-                    <grid-col span="6" style={{ display: "flex" }}>
-                      <div className="box">
-                        <h3>Back-end</h3>
-                        <ul>
-                          <li>Node.js</li>
-                          <li>Python</li>
-                          <li>MariaDB</li>
-                          <li>PHP</li>
-                        </ul>
-                      </div>
-                    </grid-col>
-                    <grid-col span="6" style={{ display: "flex" }}>
-                      <div className="box">
-                        <h3>Design</h3>
-                        <ul>
-                          <li>UI/UX Design</li>
-                          <li>Prototyping</li>
-                          <li>Brand Identity</li>
-                          <li>Illustration</li>
-                          <li>Figma</li>
-                          <li>Adobe Creative Suite</li>
-                        </ul>
-                      </div>
-                    </grid-col>
-                    <grid-col span="6" style={{ display: "flex" }}>
-                      <div className="box">
-                        <h3>AI/Data</h3>
-                        <ul>
-                          <li>AI</li>
-                          <li>D3.js</li>
-                        </ul>
-                      </div>
-                    </grid-col>
-                  </grid-row>
-                </grid-container>
-              </div>
+              <h2>Education</h2>
+              <ul>
+                <li>
+                  <strong>New York University</strong> - Master of Professional
+                  Studies, Interactive Telecommunications
+                </li>
+                <li>
+                  <strong>Pennsylvania State University</strong> - Bachelor of
+                  Humanities, Communications
+                </li>
+                <li>
+                  <strong>Harrisburg Area Community College</strong> - Associate
+                  of Art, Graphic Design
+                </li>
+              </ul>
 
               <hr />
-              <h2>Education</h2>
-              <div className="box">
-                <ul>
-                  <li>
-                    <strong>New York University</strong> - Master of
-                    Professional Studies, Interactive Telecommunications
-                  </li>
-                  <li>
-                    <strong>Pennsylvania State University</strong> - Bachelor of
-                    Humanities, Communications
-                  </li>
-                  <li>
-                    <strong>Harrisburg Area Community College</strong> -
-                    Associate of Art, Graphic Design
-                  </li>
-                </ul>
-              </div>
-
-              <hr />
-              <h2>Education</h2>
               <grid-container style={{ margin: "0 auto", padding: "0" }}>
                 <grid-row style={{ alignItems: "stretch" }}>
                   <grid-col span="6" style={{ display: "flex" }}>
-                    <div className="box">
+                    <div>
                       <h3>Honors &amp; Awards</h3>
                       <ul>
                         <li>14 Keystone Media Awards for illustration</li>
@@ -205,7 +142,7 @@ function About() {
                     </div>
                   </grid-col>
                   <grid-col span="6" style={{ display: "flex" }}>
-                    <div className="box">
+                    <div>
                       <h3>Quick Facts</h3>
                       <ul>
                         <li>Ultimate Frisbee player</li>
@@ -233,6 +170,41 @@ function About() {
                   transitionDelay: "0.7s",
                 }}
               />
+              {/* Technical Skills */}
+              <div
+                id="technical-skills"
+                className="element-fade"
+                style={{
+                  opacity: visible ? 1 : 0,
+                  transform: visible ? "translateY(0)" : "translateY(1rem)",
+                  transitionDelay: "1.1s",
+                }}
+              >
+                <h2>Technical Skills</h2>
+                <ul>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Vue.js</li>
+                  <li>TypeScript</li>
+                  <li>React</li>
+                  <li>Next.js</li>
+                  <li>Solid.js</li>
+                  <li>Node.js</li>
+                  <li>Python</li>
+                  <li>MariaDB</li>
+                  <li>PHP</li>
+                  <li>UI/UX Design</li>
+                  <li>Prototyping</li>
+                  <li>Brand Identity</li>
+                  <li>Illustration</li>
+                  <li>Figma</li>
+                  <li>Photoshop</li>
+                  <li>Illustrator</li>
+                  <li>AI</li>
+                  <li>D3.js</li>
+                </ul>
+              </div>
             </div>
           </grid-col>
         </grid-row>

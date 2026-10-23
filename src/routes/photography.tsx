@@ -53,28 +53,15 @@ function RouteComponent() {
       <title>{`Photography - ${SITE_TITLE}`}</title>
 
       <grid-container size="lg" style={{ margin: "0 auto", padding: "0" }}>
-        <grid-row style={{ alignItems: "stretch" }}>
-          <grid-col span="12" style={{ display: "flex" }}>
-            <div
-              className="box content-box element-fade"
-              style={{
-                opacity: visible ? 1 : 0,
-                transform: visible ? "translateY(0)" : "translateY(1rem)",
-              }}
-            >
-              <div className="content-box-inner">
-                <h1>Photography</h1>
-                <p>
-                  I started shooting digitally with a 2-megapixel(!) Kodak
-                  camera back in 2000. Since that time, I've worked commerically
-                  and have also taught photography at the college-level. These
-                  days, it remains primarily a hobby and a record of where I've
-                  been.
-                </p>
-              </div>
-            </div>
-          </grid-col>
-        </grid-row>
+        <header id="page-header">
+          <h1>Photography</h1>
+          <p>
+            I started shooting digitally with a 2-megapixel(!) Kodak camera back
+            in 2000. Since that time, I've worked commerically and have also
+            taught photography at the college-level. These days, it remains
+            primarily a hobby and a record of where I've been.
+          </p>
+        </header>
 
         <LightGallery
           key={photos.length}

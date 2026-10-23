@@ -46,30 +46,16 @@ function RouteComponent() {
     <section id="portfolio">
       <title>{`Portfolio - ${SITE_TITLE}`}</title>
 
-      <grid-container size="lg" style={{ margin: "0 auto", padding: "0" }}>
-        <grid-row style={{ alignItems: "stretch" }}>
-          <grid-col span="12" style={{ display: "flex" }}>
-            <div
-              className="box content-box element-fade"
-              style={{
-                opacity: visible ? 1 : 0,
-                transform: visible ? "translateY(0)" : "translateY(1rem)",
-              }}
-            >
-              <div className="content-box-inner">
-                <h1>Portfolio</h1>
-                <p>
-                  My focus the past few years has been building single-page
-                  applications and web apps with React, TypeScript, and Node.js
-                  (most of which can't be shared publicly). Below are examples
-                  of my work with small businesses through and include examples
-                  of visual design, development, and branding.
-                </p>
-              </div>
-            </div>
-          </grid-col>
-        </grid-row>
-      </grid-container>
+      <header id="page-header">
+        <h1>Portfolio</h1>
+        <p>
+          My focus the past few years has been building single-page applications
+          and web apps with React, TypeScript, and Node.js (most of which can't
+          be shared publicly). Below are examples of my work with small
+          businesses through and include examples of visual design, development,
+          and branding.
+        </p>
+      </header>
 
       <div
         style={{

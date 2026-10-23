@@ -33,15 +33,14 @@ function RouteComponent() {
         <p>
           <em>
             Last Published: {dayjs(__BUILD_DATE__).format("MMMM D, YYYY")}
-          </em>
-        </p>
-        <p>
+          </em>{" "}
+          -{" "}
           <em>
             Inspired by the <a href="https://nownownow.com/">Now Now Now</a>{" "}
             project.
           </em>
         </p>
-        <h2>What I'm Up To</h2>
+        <p></p>
         <ul>
           <li>Trying to vibe-code a project from start to finish</li>
           <li>Brushing up on my Python skills</li>
@@ -50,12 +49,10 @@ function RouteComponent() {
             <a href="https://theburgnews.com/">The Burg</a> illustration
           </li>
           <li>
-            Reading "All the Beauty in the World: The Metropolitan Museum of Art
-            and Me"
+            Reading "Bowling Alone: The Collapse and Revival of American
+            Community" by Robert D. Putnam
           </li>
-          <li>
-            Watching <em>The Pitt</em>.
-          </li>
+          <li>Kicking the tires on Payload as a replacements for WordPress.</li>
           <li>
             Working on throwing an{" "}
             <a href="https://ultimatefrisbeehq.com/pages/trick-frisbee-throws">

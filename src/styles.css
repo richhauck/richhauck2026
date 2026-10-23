@@ -9,6 +9,7 @@
   --color-text: #fff;
   --color-text-alt: #bbb;
   --border: 1px solid rgba(255, 255, 255, 0.3);
+  --border-accent: 2px solid var(--color-primary);
   --black: #000;
   --min-height: 650px;
 }
@@ -43,7 +44,7 @@ h6 {
 h2 {
   font-size: 1.5rem;
   text-transform: uppercase;
-  border-left: #f00 2px solid;
+  border-left: var(--border-accent);
   padding-left: 1rem;
 }
 h4 {
@@ -73,6 +74,24 @@ ul {
 #main-header {
   text-transform: uppercase;
   padding: 1.5rem 0;
+}
+#page-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 80rem;
+  margin: 2rem auto 3rem;
+}
+#page-header h1 {
+  text-transform: uppercase;
+  margin: 0 4rem 0 0;
+}
+#page-header p {
+  border-left: var(--border-accent);
+  padding-left: 2rem;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin: 0;
 }
 #top-gradient {
   position: absolute;
@@ -166,7 +185,6 @@ img.border {
   transition-delay: 0.3s;
 }
 .content-box-inner {
-  max-width: 50rem;
   margin: 0 auto;
 }
 
@@ -262,7 +280,7 @@ body#about #highlight {
 }
 body#portfolio #highlight {
   width: 87px;
-  right: 325px;
+  right: 324px;
 }
 body#illustration #highlight {
   width: 108px;
@@ -423,6 +441,22 @@ figcaption {
     color: var(--color-text-alt);
   }
 }
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.pill {
+  padding: 0.1rem 0.6rem;
+  border: var(--border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  line-height: 1.4rem;
+  color: var(--color-text-alt);
+}
 
 /* FOOTER */
 #social-links {
@@ -478,6 +512,19 @@ figcaption {
   }
   #intro {
     flex-direction: column;
+  }
+  #page-header {
+    display: block;
+    justify-content: flex-start;
+    padding: 0 2rem;
+    margin: 0 auto 2rem;
+  }
+  #page-header h1 {
+    margin: 1rem 0;
+  }
+  #page-header p {
+    border-left: none;
+    padding-left: 0;
   }
   #main-footer * {
     text-align: center;
