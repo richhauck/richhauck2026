@@ -22,7 +22,13 @@ const WorkThumb: FC<MediaThumbProps> = ({ props, index = 0 }) => {
         <img src={props.imageUrl} alt={props.name} />
         <figcaption>
           <h3>{props.name}</h3>
-          <span>{props.categories.join(", ")}</span>
+          <ul className="pills">
+            {props.categories.map((category) => (
+              <li key={category} className="pill">
+                {category}
+              </li>
+            ))}
+          </ul>
         </figcaption>
       </figure>
     </a>

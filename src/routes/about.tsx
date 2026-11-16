@@ -14,6 +14,49 @@ function About() {
     return () => cancelAnimationFrame(id);
   }, []);
 
+  const experiences = [
+    {
+      company: "Oliver Wyman",
+      position: "Lead Software Engineer - Quotient AI Team",
+      period: "August 2021 - Present",
+      location: "New York, NY",
+      description:
+        "Led front-end design and development of an internal generative AI platform used by thousands of consultants firm-wide. Architected the UI for a tool that orchestrates multiple LLMs, integrates with SharePoint, and includes a visual DAG editor for prompt chaining. Managed a team of front-end engineers.",
+    },
+    {
+      company: "Hauck Interactive",
+      position: "Owner/Designer/Developer",
+      period: "January 2006 - Present",
+      location: "Harrisburg, PA",
+      description:
+        "Interactive design, development, and branding for small businesses and agencies. Worked with clients including Fitbit, Showtime Networks, Verizon, and NYU.",
+    },
+    {
+      company: "HACC (Harrisburg Area Community College)",
+      position: "Adjunct Instructor",
+      period: "January 2004 - Present",
+      location: "Harrisburg, PA",
+      description:
+        "Teach interactive media and design. Serving on the graphic and interactive design program's advisory board.",
+    },
+    {
+      company: "Deloitte",
+      position: "Senior Solutions Specialist",
+      period: "June 2019 - August 2021",
+      location: "Mechanicsburg, PA",
+      description:
+        "Built D3 and ArcGIS visualizations on a React-based CMS backed by PostgreSQL for a federal government client.",
+    },
+    {
+      company: "New York Stock Exchange",
+      position: "Engineer",
+      period: "July 2018 - April 2019",
+      location: "New York, NY",
+      description:
+        "Assisted in the acquisition of the startup Radiate, helped architect ICE/NYSE's Insights portal and developed a custom video player. Supplied design/development to other Intercontinental Exchange sites including Bakkt.",
+    },
+  ];
+
   return (
     <section id="about">
       <title>{`About - ${SITE_TITLE}`}</title>
@@ -42,54 +85,127 @@ function About() {
                 user.
               </p>
               <p>
-                I'm currently a lead software engineer with Oliver Wyman, where
-                I prototype web applications. I previously held roles with
-                Deloitte and the NYSE.
-              </p>
-
-              <p>
-                Prior to that, I operated through{" "}
-                <a href="https://www.hauckinteractive.com">
-                  Hauck Interactive, Inc.
-                </a>{" "}
-                helping small and medium businesses with design. I still work
-                under this for the occasional small project, as well as for
-                award-winning illustrations with{" "}
-                <a href="https://theburgnews.com/">The Burg</a> and some popular{" "}
-                <a href="https://www.torchbearersauces.com/">hot sauces</a>.
-              </p>
-
-              <p>
-                My teaching career stemmed from wanting to give students an
-                education in web design that more closely aligned with the
-                industry--something I didn't experience in my first web design
-                class. I've since taught for over 20 years.
-              </p>
-
-              <p>
-                I currently reside in Harrisburg, Pennsylvania with my wife and
-                three boys. I play pickup ultimate whenever I can, and practice
-                Judo and Jujitsu.
-              </p>
-              <p>
                 Check out my <a href="/now">Now</a> page to read up on what I'm
                 currently doing.
               </p>
+              <hr />
+              {/* Career Journey */}
+              <h2>Career Journey</h2>
+              {experiences.map((exp) => (
+                <div
+                  className="box"
+                  style={{
+                    marginBottom: "1rem",
+                  }}
+                  key={exp.company}
+                >
+                  <h4 style={{ marginBottom: "0" }}>{exp.position}</h4>
+                  <p style={{ marginTop: "0" }}>
+                    {exp.company}
+                    <br />
+                    {exp.period} | {exp.location}
+                  </p>
+                  <p>{exp.description}</p>
+                </div>
+              ))}
+
+              <hr />
+              <h2>Education</h2>
+              <ul>
+                <li>
+                  <strong>New York University</strong> - Master of Professional
+                  Studies, Interactive Telecommunications
+                </li>
+                <li>
+                  <strong>Pennsylvania State University</strong> - Bachelor of
+                  Humanities, Communications
+                </li>
+                <li>
+                  <strong>Harrisburg Area Community College</strong> - Associate
+                  of Art, Graphic Design
+                </li>
+              </ul>
+
+              <hr />
+              <grid-container style={{ margin: "0 auto", padding: "0" }}>
+                <grid-row style={{ alignItems: "stretch" }}>
+                  <grid-col span="6" style={{ display: "flex" }}>
+                    <div>
+                      <h3>Honors &amp; Awards</h3>
+                      <ul>
+                        <li>14 Keystone Media Awards for illustration</li>
+                        <li>
+                          Prix Ars Electronica, Honorary Mention: "Digital
+                          Communities", 2006
+                        </li>
+                      </ul>
+                    </div>
+                  </grid-col>
+                  <grid-col span="6" style={{ display: "flex" }}>
+                    <div>
+                      <h3>Quick Facts</h3>
+                      <ul>
+                        <li>Ultimate Frisbee player</li>
+                        <li>Based in Harrisburg, Pennsylvania</li>
+                        <li>20+ years teaching web design</li>
+                        <li>Practice Judo and Jujitsu</li>
+                      </ul>
+                    </div>
+                  </grid-col>
+                </grid-row>
+              </grid-container>
             </div>
           </grid-col>
           <grid-col span="4" style={{ display: "flex" }}>
-            <img
-              src="images/rich-hauck.webp"
-              alt="Rich Hauck"
-              className="element-fade border"
-              style={{
-                width: "100%",
-                objectFit: "cover",
-                opacity: visible ? 1 : 0,
-                transform: visible ? "translateY(0)" : "translateY(1rem)",
-                transitionDelay: "0.7s",
-              }}
-            />
+            <div style={{ width: "100%" }}>
+              <img
+                src="images/rich-hauck.webp"
+                alt="Rich Hauck"
+                className="element-fade border"
+                style={{
+                  width: "100%",
+                  objectFit: "cover",
+                  opacity: visible ? 1 : 0,
+                  transform: visible ? "translateY(0)" : "translateY(1rem)",
+                  transitionDelay: "0.7s",
+                }}
+              />
+              {/* Technical Skills */}
+              <div
+                id="technical-skills"
+                className="element-fade"
+                style={{
+                  opacity: visible ? 1 : 0,
+                  transform: visible ? "translateY(0)" : "translateY(1rem)",
+                  transitionDelay: "1.1s",
+                }}
+              >
+                <h2>Technical Skills</h2>
+                <ul>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Vue.js</li>
+                  <li>TypeScript</li>
+                  <li>React</li>
+                  <li>Next.js</li>
+                  <li>Solid.js</li>
+                  <li>Node.js</li>
+                  <li>Python</li>
+                  <li>MariaDB</li>
+                  <li>PHP</li>
+                  <li>UI/UX Design</li>
+                  <li>Prototyping</li>
+                  <li>Brand Identity</li>
+                  <li>Illustration</li>
+                  <li>Figma</li>
+                  <li>Photoshop</li>
+                  <li>Illustrator</li>
+                  <li>AI</li>
+                  <li>D3.js</li>
+                </ul>
+              </div>
+            </div>
           </grid-col>
         </grid-row>
       </grid-container>
