@@ -71,8 +71,9 @@ function About() {
                 transitionDelay: "0.3s",
               }}
             >
-              <h1>About Me</h1>
-              <p>
+              <h1>About</h1>
+              <h2>Overview</h2>
+              <p style={{ paddingLeft: "1rem" }}>
                 I started my career as a web designer completing interface
                 designs, illustration work, and simple web-based games and
                 screensavers. I was attracted to programming in the early 2000s
@@ -84,32 +85,37 @@ function About() {
                 and am always focusing on technology through the lens of the
                 user.
               </p>
-              <p>
+              <p style={{ paddingLeft: "1rem" }}>
                 Check out my <a href="/now">Now</a> page to read up on what I'm
-                currently doing.
+                currently doing or my blog at{" "}
+                <a href="https://mandalatv.net/" target="_blank">
+                  mandalatv.net
+                </a>
+                .
               </p>
               <hr />
               {/* Career Journey */}
               <h2>Career Journey</h2>
               {experiences.map((exp) => (
-                <div
-                  className="box"
-                  style={{
-                    marginBottom: "1rem",
-                  }}
-                  key={exp.company}
-                >
-                  <h4 style={{ marginBottom: "0" }}>{exp.position}</h4>
-                  <p style={{ marginTop: "0" }}>
-                    {exp.company}
-                    <br />
-                    {exp.period} | {exp.location}
-                  </p>
-                  <p>{exp.description}</p>
-                </div>
+                <>
+                  <div
+                    style={{
+                      margin: "0 1rem",
+                    }}
+                    key={exp.company}
+                  >
+                    <h4 style={{ marginBottom: "0" }}>{exp.position}</h4>
+                    <p style={{ marginTop: "0" }}>
+                      {exp.company}
+                      <br />
+                      {exp.period} | {exp.location}
+                    </p>
+                    <p>{exp.description}</p>
+                  </div>
+                  <hr />
+                </>
               ))}
 
-              <hr />
               <h2>Education</h2>
               <ul>
                 <li>
@@ -131,7 +137,7 @@ function About() {
                 <grid-row style={{ alignItems: "stretch" }}>
                   <grid-col span="6" style={{ display: "flex" }}>
                     <div>
-                      <h3>Honors &amp; Awards</h3>
+                      <h2>Honors &amp; Awards</h2>
                       <ul>
                         <li>14 Keystone Media Awards for illustration</li>
                         <li>
@@ -143,7 +149,7 @@ function About() {
                   </grid-col>
                   <grid-col span="6" style={{ display: "flex" }}>
                     <div>
-                      <h3>Quick Facts</h3>
+                      <h2>Quick Facts</h2>
                       <ul>
                         <li>Ultimate Frisbee player</li>
                         <li>Based in Harrisburg, Pennsylvania</li>
@@ -173,7 +179,7 @@ function About() {
               {/* Technical Skills */}
               <div
                 id="technical-skills"
-                className="element-fade"
+                className="element-fade box"
                 style={{
                   opacity: visible ? 1 : 0,
                   transform: visible ? "translateY(0)" : "translateY(1rem)",

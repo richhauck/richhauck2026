@@ -49,10 +49,11 @@ function RouteComponent() {
             <a href="https://theburgnews.com/">The Burg</a> illustration
           </li>
           <li>
-            Reading "Bowling Alone: The Collapse and Revival of American
-            Community" by Robert D. Putnam
+            Building my blog with emdash at{" "}
+            <a href="https://mandalatv.net/" target="_blank">
+              mandalatv.net
+            </a>
           </li>
-          <li>Kicking the tires on Payload as a replacements for WordPress.</li>
           <li>
             Working on throwing an{" "}
             <a href="https://ultimatefrisbeehq.com/pages/trick-frisbee-throws">
